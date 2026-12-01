@@ -1,0 +1,76 @@
+/* Tema sederhana: biru tua, putih dan hijau kebiruan. */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f8;
+    -fx-text-fill: #233444;
+    -fx-accent: #20756b;
+    -fx-focus-color: #20756b;
+    -fx-faint-focus-color: transparent;
+}
+.label { -fx-text-fill: #233444; }
+.judul { -fx-font-size: 27px; -fx-font-weight: bold; }
+.section-title { -fx-font-size: 17px; -fx-font-weight: bold; }
+.muted { -fx-text-fill: #627386; -fx-font-size: 13px; }
+.eyebrow { -fx-font-size: 11px; -fx-font-weight: bold; -fx-text-fill: #20756b; }
+.field-label { -fx-font-weight: bold; -fx-font-size: 12px; }
+.brand-panel { -fx-background-color: #19364d; -fx-padding: 42 34 32 34; }
+.brand-kicker { -fx-text-fill: #b9d4dc; -fx-font-size: 12px; -fx-font-weight: bold; }
+.brand-title { -fx-text-fill: white; -fx-font-size: 37px; -fx-font-weight: bold; }
+.brand-copy { -fx-text-fill: #d2e0e8; -fx-font-size: 15px; }
+.brand-panel .separator .line { -fx-border-color: #426076 transparent transparent transparent; }
+.header { -fx-background-color: #19364d; -fx-padding: 14 28; }
+.header-brand { -fx-text-fill: white; -fx-font-size: 19px; -fx-font-weight: bold; }
+.header-role { -fx-text-fill: #d2e0e8; -fx-font-weight: bold; }
+.panel, .stat { -fx-background-color: white; -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #dce3e9; -fx-padding: 17; }
+.stat-value { -fx-text-fill: #19364d; -fx-font-size: 28px; -fx-font-weight: bold; }
+.button { -fx-background-radius: 5; -fx-border-radius: 5; -fx-padding: 9 15; -fx-font-weight: bold; -fx-cursor: hand; }
+.button.primary { -fx-background-color: #20756b; -fx-text-fill: white; }
+.button.primary:hover { -fx-background-color: #185c54; }
+.button.secondary { -fx-background-color: white; -fx-text-fill: #19364d; -fx-border-color: #c9d4dd; }
+.button.secondary:hover { -fx-background-color: #eaf0f4; }
+.button.danger { -fx-background-color: #fff6f6; -fx-text-fill: #9e3434; -fx-border-color: #e4b8b8; }
+.button.danger:hover { -fx-background-color: #f8e4e4; }
+.button.header-button { -fx-background-color: #314f64; -fx-text-fill: white; -fx-border-color: #668096; }
+.button.header-button:hover { -fx-background-color: #42647b; }
+.button:disabled { -fx-opacity: 0.48; -fx-cursor: default; }
+.text-field, .password-field { -fx-background-color: white; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #cdd7e0; -fx-padding: 10 11; -fx-prompt-text-fill: #82909d; }
+.text-field:focused, .password-field:focused { -fx-border-color: #20756b; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.table-view { -fx-background-color: white; -fx-border-color: #dce3e9; -fx-background-radius: 5; -fx-border-radius: 5; -fx-padding: 0; -fx-fixed-cell-size: 38; }
+.table-view .column-header-background, .table-view .column-header, .table-view .filler { -fx-background-color: #eaf0f4; }
+.table-view .column-header .label { -fx-alignment: CENTER_LEFT; -fx-padding: 0 8; -fx-font-size: 12px; -fx-text-fill: #3c5263; }
+.table-view .column-header { -fx-size: 38; }
+.table-row-cell { -fx-background-color: white; -fx-border-color: transparent transparent #edf0f3 transparent; }
+.table-row-cell:odd { -fx-background-color: #f9fafb; }
+.table-row-cell:filled:hover { -fx-background-color: #edf5f4; }
+.table-row-cell:filled:selected { -fx-background-color: #d5eae6; }
+.table-row-cell:filled:selected .table-cell { -fx-text-fill: #183e3a; }
+.table-cell { -fx-padding: 6 8; -fx-alignment: CENTER_LEFT; -fx-border-color: transparent; -fx-text-fill: #233444; }
+.table-row-cell:empty { -fx-background-color: white; -fx-border-color: transparent; }
+.tab-pane .tab-header-background { -fx-background-color: transparent; }
+.tab-pane .tab { -fx-background-color: #e6ecf1; -fx-background-radius: 5 5 0 0; -fx-padding: 8 17; }
+.tab-pane .tab:selected { -fx-background-color: white; }
+.tab-pane .tab .tab-label { -fx-text-fill: #52677a; -fx-font-weight: bold; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: #20756b; }
+.tab-pane .tab:selected .focus-indicator { -fx-border-color: transparent; }
+.dialog-pane { -fx-background-color: #f4f6f8; }
+
+.combo-box { -fx-background-color: white; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #cdd7e0; -fx-padding: 4 5; }
+.combo-box:focused { -fx-border-color: #20756b; }
+.combo-box .list-cell { -fx-text-fill: #233444; -fx-padding: 6 8; }
+.combo-box-popup .list-cell:filled:selected, .combo-box-popup .list-cell:filled:hover { -fx-background-color: #d5eae6; -fx-text-fill: #183e3a; }
+
+/* Penyempurnaan dashboard: status dan form jadwal. */
+.root { -fx-background-color: #f1f4f6; }
+.header { -fx-padding: 15 28; }
+.stat { -fx-border-color: #dbe4e9; -fx-border-width: 1 1 1 4; -fx-border-color: #dbe4e9 #dbe4e9 #dbe4e9 #20756b; }
+.saved-indicator { -fx-text-fill: #bfe3d5; -fx-font-size: 12px; }
+.status-pill { -fx-font-size: 11px; -fx-font-weight: bold; -fx-padding: 4 8; -fx-background-radius: 4; }
+.status-open { -fx-background-color: #e0f1e9; -fx-text-fill: #21684b; }
+.status-full { -fx-background-color: #f9e7e5; -fx-text-fill: #963b35; }
+.status-neutral { -fx-background-color: #e9edf1; -fx-text-fill: #52677a; }
+.date-picker { -fx-background-color: white; -fx-background-radius: 5; -fx-border-color: #cdd7e0; -fx-border-radius: 5; }
+.date-picker .text-field { -fx-border-color: transparent; }
+.date-picker .arrow-button { -fx-background-color: #e6eeef; }
+.combo-box:editable > .text-field { -fx-border-color: transparent; -fx-padding: 5 6; }

@@ -1,0 +1,44 @@
+LULUS 1: Pertama kali dijalankan tanpa data contoh
+LULUS 2: File dibuat otomatis setelah publikasi
+LULUS 3: Alias ruangan GIK terdeteksi bentrok
+LULUS 4: Overlap dari awal terdeteksi
+LULUS 5: Jadwal di dalam jadwal terdeteksi
+LULUS 6: Jadwal mencakup jadwal awal terdeteksi
+LULUS 7: Waktu identik terdeteksi
+LULUS 8: Ruangan berbeda pada waktu sama diizinkan
+LULUS 9: Jam berurutan di ruangan sama diizinkan, nama konsisten
+LULUS 10: Tanggal berbeda diizinkan, termasuk acara berulang
+LULUS 11: Jam selesai sebelum mulai ditolak
+LULUS 12: Durasi nol ditolak
+LULUS 13: Kuota nol ditolak
+LULUS 14: Jadwal lampau ditolak
+LULUS 15: Tanggal kosong ditolak
+LULUS 16: Format jam invalid ditolak
+LULUS 17: Format jam valid diterima
+LULUS 18: Tiket mahasiswa tersimpan
+LULUS 19: Tiket ganda ditolak
+LULUS 20: Bentrok jadwal mahasiswa walaupun ruangan berbeda ditolak
+LULUS 21: Mahasiswa dapat mendaftar acara berurutan
+LULUS 22: Mahasiswa dapat mendaftar di tanggal berbeda
+LULUS 23: Tiket mahasiswa lain tidak tercampur
+LULUS 24: Kuota penuh ditolak
+LULUS 25: Acara dengan peserta tidak dapat dihapus
+LULUS 26: NPM yang sama dan identitas berbeda ditolak
+LULUS 27: NPM harus angka
+LULUS 28: Prodi kosong ditolak
+LULUS 29: Login panitia
+LULUS 30: Pencarian tanggal
+LULUS 31: Pencarian peserta
+LULUS 32: Acara dan jadwal tetap ada saat model dibuka ulang
+LULUS 33: Daftar peserta dan kuota pulih
+LULUS 34: Tiket mahasiswa pulih setelah restart
+LULUS 35: Bentrok ruangan tetap terdeteksi setelah restart
+LULUS 36: Bentrok mahasiswa tetap terdeteksi setelah restart
+LULUS 37: Batal tiket mengembalikan kuota
+LULUS 38: Hapus acara kosong
+LULUS 39: Pembatalan dan penghapusan tersimpan
+LULUS 40: Tiket tersisa benar setelah hapus acara (indeks data diperbarui)
+LULUS 41: Data rusak tidak ditimpa
+LULUS 42: Gagal simpan tidak meninggalkan acara palsu di memori
+LULUS 43: Polymorphism tetap diterapkan
+Total lulus: 43
